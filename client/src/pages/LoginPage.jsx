@@ -612,7 +612,7 @@ export default function LoginPage({ setActiveTab }) {
             <button
               type="button"
               disabled={isLoading}
-              onClick={() => setIsGoogleModalOpen(true)}
+              onClick={handleGoogleSignIn}
               className="google-sign-in-btn"
               style={{
                 width: '100%',

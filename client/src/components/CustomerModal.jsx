@@ -732,6 +732,20 @@ export default function CustomerModal({ isOpen, onClose, customerToEdit = null, 
             </div>
           </div>
 
+          {errorMessage && (
+            <div style={{
+              backgroundColor: '#fef2f2',
+              border: '1px solid #fecaca',
+              color: '#dc2626',
+              padding: '10px 14px',
+              borderRadius: '8px',
+              fontSize: '0.85rem',
+              fontWeight: 600,
+            }}>
+              ⚠️ {errorMessage}
+            </div>
+          )}
+
           <div style={{ display: 'flex', gap: '10px', marginTop: '6px' }}>
             <button
               type="button"
