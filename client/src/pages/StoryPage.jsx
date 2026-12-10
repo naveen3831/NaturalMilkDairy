@@ -123,7 +123,7 @@ export default function StoryPage({ setActiveTab }) {
           </h1>
 
           <p style={{ color: '#d1fae5', fontSize: '1.15rem', lineHeight: 1.6, maxWidth: '680px', margin: '0 auto', textShadow: '0 2px 10px rgba(0,0,0,0.4)' }}>
-            From green pastures to your kitchen table in under 4 hours. How Natural Milk Dairy was founded to bring back authentic, unadulterated milk.
+            From green pastures to your kitchen table in under 4 hours. How Milk Dairy was founded to bring back authentic, unadulterated milk.
           </p>
         </div>
       </div>
@@ -147,13 +147,13 @@ export default function StoryPage({ setActiveTab }) {
               The Truth About Modern Milk
             </span>
             <h2 style={{ fontSize: '2.5rem', color: '#0c2340', fontWeight: 900, lineHeight: 1.2, margin: '8px 0 18px 0' }}>
-              Why We Started Natural Milk Dairy
+              Why We Started Milk Dairy
             </h2>
             <p style={{ color: '#475569', fontSize: '1.02rem', lineHeight: 1.7, marginBottom: '16px' }}>
               For decades, families trusted neighborhood milkmen. But over time, corporate milk supply chains became complicated: milk began traveling hundreds of kilometers across state borders, undergoing chemical reconstitution, powdered additions, and sitting in plastic pouches for weeks.
             </p>
             <p style={{ color: '#475569', fontSize: '1.02rem', lineHeight: 1.7, marginBottom: '24px' }}>
-              We founded Natural Milk Dairy with a simple rule: <strong>keep it pure, keep it local, and never compromise</strong>. 
+              We founded Milk Dairy with a simple rule: <strong>keep it pure, keep it local, and never compromise</strong>. 
               Our cows graze on lush natural green fodder. They are milked in pristine touchless conditions, chilled to 4°C immediately, and bottled in sterilized glass containers before sunrise.
             </p>
 

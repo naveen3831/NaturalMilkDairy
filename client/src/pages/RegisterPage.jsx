@@ -489,11 +489,11 @@ export default function RegisterPage({ setActiveTab }) {
           <div
             className="auth-logo-wrap"
             onClick={() => setActiveTab('home')}
-            title="Natural Milk Dairy - Back to Home"
+            title="Milk Dairy - Back to Home"
           >
             <img
               src={CLOUDINARY_MEDIA.logo || CLOUDINARY_MEDIA.logoPng}
-              alt="Natural Milk Dairy"
+              alt="Milk Dairy"
               className="auth-logo-img"
               onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logoPng; }}
             />
@@ -507,7 +507,7 @@ export default function RegisterPage({ setActiveTab }) {
         <div className="auth-right-col">
           <h1 className="auth-heading">Create account</h1>
           <p className="auth-subheading">
-            Join Natural Milk Dairy for fresh doorstep morning deliveries and live tracking.
+            Join Milk Dairy for fresh doorstep morning deliveries and live tracking.
           </p>
 
           {registeredSuccess ? (

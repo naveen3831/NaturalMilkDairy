@@ -17,19 +17,9 @@ import {
   CheckCircle,
   AlertTriangle,
 } from 'lucide-react';
-import { CLOUDINARY_MEDIA, PRESET_GALLERY, getDefaultProductImage } from '../../constants/cloudinaryMedia';
+import { CLOUDINARY_MEDIA, PRESET_GALLERY, getProductImage } from '../../constants/cloudinaryMedia';
 
 const PRESET_IMAGES = PRESET_GALLERY;
-
-export const getProductImage = (p) => {
-  if (p?.image && typeof p.image === 'string' && p.image.trim() !== '') {
-    return p.image;
-  }
-  if (p?.imageUrl && typeof p.imageUrl === 'string' && p.imageUrl.trim() !== '') {
-    return p.imageUrl;
-  }
-  return getDefaultProductImage(p?.name, p?.category);
-};
 
 export default function ProductsPricing({ onNavigateToAdd, onNavigateToEdit }) {
   const { products, updateProductPrice, addProduct, updateProduct, deleteProduct, uploadImage } = useDairy();

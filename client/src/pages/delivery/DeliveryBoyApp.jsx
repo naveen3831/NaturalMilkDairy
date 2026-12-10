@@ -2743,7 +2743,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
             <div className="driver-sidebar-logo-box">
               <img
                 src={CLOUDINARY_MEDIA?.logo || '/logo.png'}
-                alt="Natural Milk Dairy"
+                alt="Milk Dairy"
                 onError={(e) => {
                   e.currentTarget.src = '/logo.png';
                 }}
@@ -2760,7 +2760,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
                   letterSpacing: '-0.01em',
                 }}
               >
-                Natural Milk Dairy
+                Milk Dairy
               </div>
               <div
                 style={{
@@ -9273,7 +9273,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
                   >
                     <img
                       src="/cat_img_milk.png"
-                      alt="Natural Milk"
+                      alt="Milk Dairy"
                       style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                       onError={(e) => {
                         e.target.style.display = 'none';
@@ -9736,7 +9736,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
                         </div>
                         <div className="profile-card-data-row">
                           <span className="profile-card-data-label">Designation</span>
-                          <span className="profile-card-data-val">Natural Milk Dairy Delivery Partner</span>
+                          <span className="profile-card-data-val">Milk Dairy Delivery Partner</span>
                         </div>
                         <div className="profile-card-data-row">
                           <span className="profile-card-data-label">Blood Group</span>
@@ -11145,7 +11145,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
               Sign Out of Driver Route?
             </h3>
             <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '0 0 22px 0', lineHeight: 1.5 }}>
-              Are you sure you want to sign out of your Natural Milk Dairy partner account?
+              Are you sure you want to sign out of your Milk Dairy partner account?
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
               <button
@@ -11216,7 +11216,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
               Delete Partner Account?
             </h3>
             <p style={{ fontSize: '0.86rem', color: '#64748b', margin: '0 0 16px 0', lineHeight: 1.5 }}>
-              Are you sure you want to permanently delete your <strong>Natural Milk Dairy Partner</strong> account?
+              Are you sure you want to permanently delete your <strong>Milk Dairy Partner</strong> account?
             </p>
             <div
               style={{
@@ -12642,7 +12642,7 @@ export default function DeliveryBoyApp({ setActiveTab }) {
 
                 {customerPhone && (
                   <a
-                    href={`https://wa.me/91${customerPhone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${item.customerName}, your fresh milk delivery from Natural Milk Dairy is arriving at your doorstep!`)}`}
+                    href={`https://wa.me/91${customerPhone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello ${item.customerName}, your fresh milk delivery from Milk Dairy is arriving at your doorstep!`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{

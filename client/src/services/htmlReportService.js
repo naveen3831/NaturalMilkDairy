@@ -1,7 +1,7 @@
 /**
  * htmlReportService.js
  * High-precision, publication-grade HTML report generator and native browser PDF printing service
- * for Natural Milk Dairy (Admin, Partner, Customer portals).
+ * for Milk Dairy (Admin, Partner, Customer portals).
  * Includes day-by-day itemized delivery logs and payment audit records.
  */
 
@@ -246,7 +246,7 @@ export function generateAllCustomersHtml({ customers = [], deliveries = [], paym
     <head>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Natural Milk Dairy - All Customers Consolidated Statement</title>
+      <title>Milk Dairy - All Customers Consolidated Statement</title>
       <style>${getCssStyles()}</style>
     </head>
     <body>
@@ -255,9 +255,9 @@ export function generateAllCustomersHtml({ customers = [], deliveries = [], paym
 
       <div class="header-container">
         <div class="dairy-brand-group">
-          <img src="https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg" alt="Natural Milk Dairy" class="dairy-logo" />
+          <img src="https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png" alt="Milk Dairy" class="dairy-logo" />
           <div>
-            <h1 class="dairy-title">NATURAL MILK DAIRY</h1>
+            <h1 class="dairy-title">MILK DAIRY</h1>
             <div class="dairy-tagline">100% Pure Organic Farm Milk • Chilled to 4°C • Doorstep Daily Delivery</div>
             <div class="dairy-contacts">Helpline: +91 97018 78789 | Email: contact@naturalmilkdairy.com | Hyderabad, Telangana</div>
           </div>
@@ -337,7 +337,7 @@ export function generateAllCustomersHtml({ customers = [], deliveries = [], paym
       </div>
 
       <div class="footer-note">
-        <span>Natural Milk Dairy Enterprise Operations • Automated Daily Billing Report</span>
+        <span>Milk Dairy Enterprise Operations • Automated Daily Billing Report</span>
         <span>Generated in Realtime • Verified Authentic</span>
       </div>
     </body>
@@ -440,7 +440,7 @@ export function generateSingleCustomerHtml({ customer = {}, deliveries = [], pay
     <head>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Natural Milk Dairy - Statement for ${name}</title>
+      <title>Milk Dairy - Statement for ${name}</title>
       <style>${getCssStyles()}</style>
     </head>
     <body>
@@ -449,9 +449,9 @@ export function generateSingleCustomerHtml({ customer = {}, deliveries = [], pay
 
       <div class="header-container">
         <div class="dairy-brand-group">
-          <img src="https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg" alt="Natural Milk Dairy" class="dairy-logo" />
+          <img src="https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png" alt="Milk Dairy" class="dairy-logo" />
           <div>
-            <h1 class="dairy-title">NATURAL MILK DAIRY</h1>
+            <h1 class="dairy-title">MILK DAIRY</h1>
             <div class="dairy-tagline">100% Pure Organic Farm Milk • Chilled to 4°C • Doorstep Daily Delivery</div>
             <div class="dairy-contacts">Helpline: +91 97018 78789 | Email: contact@naturalmilkdairy.com | Hyderabad, Telangana</div>
           </div>
@@ -544,7 +544,7 @@ export function generateSingleCustomerHtml({ customer = {}, deliveries = [], pay
       </div>
 
       <div class="footer-note">
-        <span>Natural Milk Dairy Official Customer Statement • 100% Pure Organic Milk</span>
+        <span>Milk Dairy Official Customer Statement • 100% Pure Organic Milk</span>
         <span>Generated in Realtime • Thank You For Being Our Customer!</span>
       </div>
     </body>

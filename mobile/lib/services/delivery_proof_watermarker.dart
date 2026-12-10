@@ -68,7 +68,7 @@ class DeliveryProofWatermarker {
       // Line 1: Brand & Verified Badge
       final badgePainter = TextPainter(
         text: TextSpan(
-          text: '✓ VERIFIED DOORSTEP DELIVERY • NATURAL MILK DAIRY',
+          text: '✓ VERIFIED DOORSTEP DELIVERY • MILK DAIRY',
           style: TextStyle(
             color: const Color(0xFF34D399),
             fontSize: baseFont * 1.05,

@@ -354,7 +354,7 @@ class _ReportDownloadBottomSheetContentState
   }
 
   Future<String?> _loadLogoDataUri() async {
-    return 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg';
+    return 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png';
   }
 
   Future<_CompiledReportData> _compileReportData() async {
@@ -1625,7 +1625,7 @@ class _ReportPreviewScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const Text(
-                  'NATURAL MILK DAIRY',
+                  'MILK DAIRY',
                   style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: Color(0xFF0D5C3A)),
                 ),
                 const SizedBox(height: 2),

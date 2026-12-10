@@ -60,14 +60,14 @@ export default function ContactSettingsView() {
   useEffect(() => {
     if (contactInfo) {
       setFormData({
-        companyName: contactInfo.companyName || 'NATURAL MILK DAIRY PRIVATE LIMITED',
+        companyName: contactInfo.companyName || 'MILK DAIRY PRIVATE LIMITED',
         tagline: contactInfo.tagline || 'Natural • Pure • Healthy',
         description:
           contactInfo.description ||
           'Delivering pure farm-fresh unpasteurized milk and authentic dairy products directly to your doorstep across Mumbai.',
         address:
           contactInfo.address ||
-          'Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053',
+          'Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053',
         city: contactInfo.city || 'Mumbai',
         state: contactInfo.state || 'Maharashtra',
         pincode: contactInfo.pincode || '400053',
@@ -116,7 +116,7 @@ export default function ContactSettingsView() {
   const handleCancel = () => {
     if (contactInfo) {
       setFormData({
-        companyName: contactInfo.companyName || 'NATURAL MILK DAIRY PRIVATE LIMITED',
+        companyName: contactInfo.companyName || 'MILK DAIRY PRIVATE LIMITED',
         tagline: contactInfo.tagline || 'Natural • Pure • Healthy',
         description: contactInfo.description || '',
         address: contactInfo.address || '',
@@ -1321,7 +1321,7 @@ export default function ContactSettingsView() {
                   rows={2}
                   value={formData.address}
                   onChange={(e) => handleChange('address', e.target.value)}
-                  placeholder="Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053"
+                  placeholder="Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053"
                   required
                   style={{
                     width: '100%',
@@ -1457,7 +1457,7 @@ export default function ContactSettingsView() {
                     type="text"
                     value={formData.companyName}
                     onChange={(e) => handleChange('companyName', e.target.value)}
-                    placeholder="NATURAL MILK DAIRY PRIVATE LIMITED"
+                    placeholder="MILK DAIRY PRIVATE LIMITED"
                     required
                     style={{
                       width: '100%',

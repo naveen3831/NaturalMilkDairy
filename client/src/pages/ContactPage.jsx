@@ -70,7 +70,7 @@ export default function ContactPage({ setActiveTab }) {
   const adminDetails = {
     name: 'Naveen Kumar',
     role: 'Operations Head & Lead System Administrator',
-    company: info.companyName || 'Natural Milk Dairy Dispatch Center',
+    company: info.companyName || 'Milk Dairy Dispatch Center',
     phone: info.phone || '+91 98765 43210',
     cleanPhone: info.cleanPhone || '919876543210',
     emergencyPhone: info.phone || '+91 97018 78789',
@@ -129,7 +129,7 @@ export default function ContactPage({ setActiveTab }) {
         {
           sender: 'admin',
           senderName: 'Naveen Kumar (Admin Desk)',
-          text: 'Namaste! Welcome to Natural Milk Dairy direct support. I am Naveen Kumar from the dispatch desk. How may I assist your morning dairy delivery today?',
+          text: 'Namaste! Welcome to Milk Dairy direct support. I am Naveen Kumar from the dispatch desk. How may I assist your morning dairy delivery today?',
           createdAt: new Date().toISOString(),
         },
       ]);
@@ -319,7 +319,7 @@ export default function ContactPage({ setActiveTab }) {
               </div>
               <div>
                 <div style={{ fontSize: '0.98rem', fontWeight: 900, color: '#0c2340', lineHeight: 1.2 }}>
-                  Natural Milk Dairy Desk
+                  Milk Dairy Desk
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '5px', marginTop: '2px' }}>
                   <span style={{ width: '7px', height: '7px', borderRadius: '50%', background: '#10b981' }} />
@@ -748,7 +748,7 @@ export default function ContactPage({ setActiveTab }) {
               </a>
 
               <a
-                href={`https://wa.me/${adminDetails.cleanPhone}?text=${encodeURIComponent('Hello Admin Naveen Kumar, I need support with my Natural Milk Dairy subscription.')}`}
+                href={`https://wa.me/${adminDetails.cleanPhone}?text=${encodeURIComponent('Hello Admin Naveen Kumar, I need support with my Milk Dairy subscription.')}`}
                 target="_blank"
                 rel="noreferrer"
                 style={{

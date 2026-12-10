@@ -216,7 +216,7 @@ const getCustomerStatement = async (req, res) => {
     return res.json({
       success: true,
       statement: {
-        dairyName: 'Natural Milk Dairy',
+        dairyName: 'Milk Dairy',
         tagline: 'Natural • Pure • Healthy',
         customer: {
           id: customer.customerId,

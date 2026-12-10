@@ -802,7 +802,7 @@ const verifyPayment = async (req, res) => {
         ? `Your milk subscription has been activated successfully from ${toDateString(subscription.startDate)} to ${toDateString(subscription.endDate)}! Doorstep morning deliveries start at 5:00 AM.`
         : subscription.purpose === 'upgrade'
         ? `Your subscription plan has been upgraded to ${subscription.plan.milkQty}L ${subscription.plan.milkType || 'Milk'}.`
-        : `Your milk subscription has been extended until ${toDateString(subscription.endDate)}. Thank you for choosing Natural Milk Dairy!`;
+        : `Your milk subscription has been extended until ${toDateString(subscription.endDate)}. Thank you for choosing Milk Dairy!`;
 
       await Notification.create({
         recipientRole: 'customer',
@@ -865,7 +865,7 @@ const verifyPayment = async (req, res) => {
         ? 'Payment verified! Plan successfully upgraded.'
         : subscription.purpose === 'extend'
         ? `Payment verified! Subscription extended by ${subscription.extendDays || 30} days.`
-        : 'Payment verified and subscription activated successfully! Welcome to Natural Milk Dairy.',
+        : 'Payment verified and subscription activated successfully! Welcome to Milk Dairy.',
       subscription: {
         id: subscription._id.toString(),
         status: 'active',

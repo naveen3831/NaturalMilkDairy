@@ -191,7 +191,7 @@ export default function OutstandingReport({ onSelectCustomerLedger, onOpenPaymen
               ) : (
                 filtered.map((c) => {
                   const reminderMsg = encodeURIComponent(
-                    `Hello ${c.name},\nGreetings from *Natural Milk Dairy*!\nYour milk & curd account has an outstanding balance of *₹${c.outstanding}*.\nKindly make the payment at your earliest convenience. Thank you!`
+                    `Hello ${c.name},\nGreetings from *Milk Dairy*!\nYour milk & curd account has an outstanding balance of *₹${c.outstanding}*.\nKindly make the payment at your earliest convenience. Thank you!`
                   );
                   const waUrl = `https://wa.me/91${c.mobile.replace(/\D/g, '')}?text=${reminderMsg}`;
 

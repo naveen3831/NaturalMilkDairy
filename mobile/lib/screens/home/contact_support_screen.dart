@@ -155,7 +155,7 @@ class _ContactSupportScreenState extends State<ContactSupportScreen>
             'sender': 'admin',
             'senderName': 'Naveen Kumar (Admin Desk)',
             'text':
-                'Namaste! Welcome to Natural Milk Dairy direct support. I am Naveen Kumar from the dispatch desk. How may I assist your morning dairy delivery today?',
+                'Namaste! Welcome to Milk Dairy direct support. I am Naveen Kumar from the dispatch desk. How may I assist your morning dairy delivery today?',
             'createdAt': DateTime.now().subtract(const Duration(minutes: 5)).toIso8601String(),
           }
         ];
@@ -349,7 +349,7 @@ class _ContactSupportScreenState extends State<ContactSupportScreen>
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Natural Milk Dairy Desk',
+                  'Milk Dairy Desk',
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w900,
@@ -862,7 +862,7 @@ class _ContactSupportScreenState extends State<ContactSupportScreen>
                             ),
                           ),
                           Text(
-                            'Natural Milk Dairy Desk',
+                            'Milk Dairy Desk',
                             style: TextStyle(
                               color: Color(0xFFA7F3D0),
                               fontSize: 11,

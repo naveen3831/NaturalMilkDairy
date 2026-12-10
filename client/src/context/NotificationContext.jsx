@@ -100,9 +100,9 @@ export function NotificationProvider({ children }) {
 
     const trigger = () => {
       const options = {
-        body: body || 'New update from Natural Milk Dairy',
-        icon: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg',
-        badge: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg',
+        body: body || 'New update from Milk Dairy',
+        icon: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
+        badge: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
         vibrate: [200, 100, 200],
       };
       if ('serviceWorker' in navigator) {

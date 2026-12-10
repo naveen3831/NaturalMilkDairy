@@ -183,8 +183,8 @@ async function sendPushNotification({ recipientRole = 'all', recipientId = '', t
         notification: {
           title: String(title),
           body: String(body),
-          icon: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg',
-          badge: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg',
+          icon: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
+          badge: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
         },
       },
     };

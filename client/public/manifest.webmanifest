@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Natural Milk Dairy",
-  "short_name": "Natural Dairy",
-  "description": "Natural Milk Dairy delivery and customer app.",
+  "name": "Milk Dairy",
+  "short_name": "Milk Dairy",
+  "description": "Milk Dairy delivery and customer app.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -10,9 +10,9 @@
   "theme_color": "#059669",
   "icons": [
     {
-      "src": "https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg",
+      "src": "https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png",
       "sizes": "1024x1024",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any"
     }
   ]

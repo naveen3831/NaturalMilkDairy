@@ -282,7 +282,7 @@ export default function SubscribeModal({ isOpen, onClose, preselectedProduct = n
         key: orderData.order.keyId,
         amount: orderData.order.amount,
         currency: orderData.order.currency,
-        name: 'Natural Milk Dairy',
+        name: 'Milk Dairy',
         description: formData.frequency === 'once' ? 'One-Time Morning Milk Delivery' : '30-Day Fresh Morning Milk Delivery',
         order_id: orderData.order.id,
         prefill: { name: user.name, contact: user.mobile },

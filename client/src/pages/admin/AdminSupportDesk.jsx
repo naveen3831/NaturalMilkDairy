@@ -833,7 +833,7 @@ export default function AdminSupportDesk() {
                     {/* WhatsApp Button */}
                     {t.senderPhone && (
                       <a
-                        href={`https://wa.me/91${t.senderPhone.replace(/\D/g, '')}?text=${encodeURIComponent(`Hello ${t.senderName}, Natural Milk Dairy Admin is contacting you regarding ticket ${t.ticketId || ''}:`)}`}
+                        href={`https://wa.me/91${t.senderPhone.replace(/\D/g, '')}?text=${encodeURIComponent(`Hello ${t.senderName}, Milk Dairy Admin is contacting you regarding ticket ${t.ticketId || ''}:`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{

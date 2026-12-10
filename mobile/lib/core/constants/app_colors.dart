@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// App color palette matching Natural Milk Dairy brand tokens
+/// App color palette matching Milk Dairy brand tokens
 class AppColors {
   // Brand Green Palette
   static const Color primaryGreen = Color(0xFF0D5C3A);

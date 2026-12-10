@@ -332,7 +332,7 @@ export default function AdminLayout({
             >
               <img
                 src={CLOUDINARY_MEDIA.logo}
-                alt="Natural Milk Dairy"
+                alt="Milk Dairy"
                 onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logoPng; }}
                 style={{ width: '32px', height: '32px', objectFit: 'contain' }}
               />
@@ -347,7 +347,7 @@ export default function AdminLayout({
                   letterSpacing: '-0.01em',
                 }}
               >
-                Natural Milk Dairy
+                Milk Dairy
               </div>
               <div
                 style={{
@@ -629,7 +629,7 @@ export default function AdminLayout({
               >
                 <img
                   src={CLOUDINARY_MEDIA.logo}
-                  alt="Natural Milk Dairy"
+                  alt="Milk Dairy"
                   onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logoPng; }}
                   style={{ width: '28px', height: '28px', objectFit: 'contain' }}
                 />
@@ -639,7 +639,7 @@ export default function AdminLayout({
                   {activeTab === 'profile' ? 'Admin Profile' : 'Admin Console'}
                 </div>
                 <div style={{ fontSize: '0.74rem', fontWeight: 700, color: '#059669' }}>
-                  {activeTab === 'profile' ? 'Super Admin Details' : 'Natural Milk Dairy'}
+                  {activeTab === 'profile' ? 'Super Admin Details' : 'Milk Dairy'}
                 </div>
               </div>
             </div>

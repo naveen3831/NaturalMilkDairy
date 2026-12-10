@@ -1,6 +1,6 @@
 {
-    "name": "natural_milk_dairy",
-    "short_name": "natural_milk_dairy",
+    "name": "Milk Dairy",
+    "short_name": "Milk Dairy",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

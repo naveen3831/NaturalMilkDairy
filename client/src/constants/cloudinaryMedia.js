@@ -8,8 +8,8 @@ export const CLOUDINARY_MEDIA = {
   footerFarmBg: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545615/natural-milk-dairy/footer/footer_farm_bg.jpg',
   footerFarmLandscape: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545643/natural-milk-dairy/footer/footer_farm_landscape.jpg',
   footerBgLight: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545643/natural-milk-dairy/footer/footer_bg_light.jpg',
-  logo: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg',
-  logoPng: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg',
+  logo: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
+  logoPng: '/logo.png',
 
   // Core Dairy Products
   cowMilk: 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545630/natural-milk-dairy/assets/product-cow-milk.jpg',
@@ -88,4 +88,14 @@ export const getDefaultProductImage = (name = '', category = '') => {
   if (c === 'ghee' || n.includes('ghee')) return CLOUDINARY_MEDIA.ghee;
   if (c === 'paneer' || n.includes('paneer')) return CLOUDINARY_MEDIA.paneer;
   return CLOUDINARY_MEDIA.cowMilk;
+};
+
+export const getProductImage = (p) => {
+  if (p?.image && typeof p.image === 'string' && p.image.trim() !== '') {
+    return p.image;
+  }
+  if (p?.imageUrl && typeof p.imageUrl === 'string' && p.imageUrl.trim() !== '') {
+    return p.imageUrl;
+  }
+  return getDefaultProductImage(p?.name, p?.category);
 };

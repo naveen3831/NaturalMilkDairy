@@ -34,7 +34,7 @@ import java.io.File
 class MainActivity : FlutterActivity() {
     private val CHANNEL = "com.naturalmilk.dairy/app_launcher"
     private val NOTIFICATION_CHANNEL_ID = "natural_milk_dairy_channel_v5"
-    private val NOTIFICATION_CHANNEL_NAME = "Natural Milk Dairy Alerts"
+    private val NOTIFICATION_CHANNEL_NAME = "Milk Dairy Alerts"
     private val REQUEST_IMAGE_CAPTURE = 2024
     private val REQUEST_CAMERA_PERMISSION = 2025
     private val REQUEST_LOCATION_PERMISSION = 2026
@@ -55,7 +55,7 @@ class MainActivity : FlutterActivity() {
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, CHANNEL).setMethodCallHandler { call, result ->
             when (call.method) {
                 "showNativeNotification" -> {
-                    val title = call.argument<String>("title") ?: "Natural Milk Dairy"
+                    val title = call.argument<String>("title") ?: "Milk Dairy"
                     val body = call.argument<String>("body") ?: call.argument<String>("message") ?: "New notification"
                     showPushUpNotification(title, body)
                     result.success(true)

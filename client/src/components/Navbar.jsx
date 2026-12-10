@@ -279,7 +279,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
             >
               <img
                 src={CLOUDINARY_MEDIA.logo}
-                alt="Natural Milk Dairy"
+                alt="Milk Dairy"
                 onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logoPng; }}
                 style={{ width: '100%', height: '100%', objectFit: 'contain' }}
               />
@@ -297,7 +297,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
                   whiteSpace: 'nowrap',
                 }}
               >
-                NATURAL MILK DAIRY
+                MILK DAIRY
               </div>
               <div
                 style={{

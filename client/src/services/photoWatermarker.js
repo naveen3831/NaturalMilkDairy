@@ -1,6 +1,6 @@
 /**
  * photoWatermarker.js
- * Client-side Canvas photo watermarking for Natural Milk Dairy.
+ * Client-side Canvas photo watermarking for Milk Dairy.
  * Burns verification banner, exact real-time timestamp, doorstep location, customer name,
  * and delivery partner name directly into the image pixels before upload.
  */
@@ -80,7 +80,7 @@ export async function watermarkDeliveryPhoto(file, { customerName = 'Customer', 
           const headerSize = Math.max(14, Math.round(w * 0.024));
           ctx.font = `bold ${headerSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`;
           ctx.fillStyle = '#34D399';
-          ctx.fillText('✓ VERIFIED DOORSTEP DELIVERY • NATURAL MILK DAIRY', paddingX, currentY);
+          ctx.fillText('✓ VERIFIED DOORSTEP DELIVERY • MILK DAIRY', paddingX, currentY);
 
           // Line 2: Realtime Timestamp (Bright Gold / Yellow-Green)
           currentY += Math.round(bannerHeight * 0.24);

@@ -3,12 +3,12 @@ const { broadcast } = require('../config/websocket');
 const { ensureCloudinaryUrl } = require('../config/cloudinary');
 
 const DEFAULT_CONTACT_INFO = {
-  companyName: 'NATURAL MILK DAIRY PRIVATE LIMITED',
+  companyName: 'MILK DAIRY PRIVATE LIMITED',
   tagline: 'Natural • Pure • Healthy',
   description:
     'Delivering pure farm-fresh unpasteurized milk and authentic dairy products directly to your doorstep across Mumbai.',
   address:
-    'Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053',
+    'Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053',
   city: 'Mumbai',
   state: 'Maharashtra',
   pincode: '400053',
@@ -28,11 +28,11 @@ const DEFAULT_CONTACT_INFO = {
   footerBgImage:
     'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794486539/natural-milk-dairy/assets/footer_farm_bg.jpg',
   footerLogo:
-    'https://res.cloudinary.com/ddgjubbbx/image/upload/v1791454814/natural-milk-dairy/logo.jpg',
+    'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
   footerFarmLandscape:
     'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794486539/natural-milk-dairy/assets/footer_farm_bg.jpg',
   logoUrl:
-    'https://res.cloudinary.com/ddgjubbbx/image/upload/v1791454814/natural-milk-dairy/logo.jpg',
+    'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
   isPrimary: true,
   isActive: true,
   updatedBy: 'System Default',

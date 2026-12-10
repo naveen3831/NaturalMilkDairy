@@ -1,5 +1,5 @@
 /**
- * Centralized API Client & Endpoint Resolver for Natural Milk Dairy
+ * Centralized API Client & Endpoint Resolver for Milk Dairy
  * Supports:
  * - Local Development (localhost:3000 -> localhost:5000 via Vite proxy)
  * - Production Domains (Vercel -> Render backend https://naturalmilkdiary.onrender.com)

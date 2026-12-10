@@ -547,7 +547,7 @@ const createCustomer = async (req, res) => {
       await Notification.create({
         recipientRole: 'customer',
         recipientId: newCustomer._id.toString(),
-        title: '🥛 Welcome to Natural Milk Dairy!',
+        title: '🥛 Welcome to Milk Dairy!',
         message: `Welcome, ${cleanName}! Your customer account (${newCustomer.customerId}) is active. Pure, unadulterated farm milk deliveries are scheduled to your doorstep.`,
         type: 'system',
         data: {
@@ -1372,7 +1372,7 @@ const getCustomerLedger = async (req, res) => {
 
     const waPhone = customer.whatsapp || customer.mobile;
     const reminderMessage = encodeURIComponent(
-      `Hello ${customer.name},\nGreetings from *Natural Milk Dairy*!\nYour milk & curd delivery account has an outstanding balance of *₹${customer.currentBalance}*.\nKindly make the payment via UPI/Cash. Thank you for choosing fresh & pure dairy!`
+      `Hello ${customer.name},\nGreetings from *Milk Dairy*!\nYour milk & curd delivery account has an outstanding balance of *₹${customer.currentBalance}*.\nKindly make the payment via UPI/Cash. Thank you for choosing fresh & pure dairy!`
     );
     const whatsappUrl = `https://wa.me/91${waPhone.replace(/\D/g, '')}?text=${reminderMessage}`;
 
@@ -2807,7 +2807,7 @@ const extendSubscription = async (req, res) => {
         recipientRole: 'customer',
         title: hasExistingActive ? '🎉 Subscription Extended' : '🎉 Subscription Successful',
         message: hasExistingActive
-          ? `Your milk subscription has been extended by ${numDays} days until ${formatDate(newEndDate)}. Thank you for choosing Natural Milk Dairy!`
+          ? `Your milk subscription has been extended by ${numDays} days until ${formatDate(newEndDate)}. Thank you for choosing Milk Dairy!`
           : `Your milk subscription has been activated successfully for ${numDays} days until ${formatDate(newEndDate)}! Doorstep morning deliveries start at 5:00 AM.`,
         type: hasExistingActive ? 'subscription_extended' : 'subscription_activated',
         data: { customerId: customer.customerId, newEndDate: newEndDate.toISOString(), days: numDays },

@@ -309,7 +309,7 @@ export default function LeafletMapPicker({
           </p>
         </div>
 
-        {/* Big Natural Milk Dairy Brand Green 'Confirm Location' Button */}
+        {/* Big Milk Dairy Brand Green 'Confirm Location' Button */}
         <button
           type="button"
           onClick={handleConfirm}

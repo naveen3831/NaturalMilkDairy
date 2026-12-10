@@ -29,10 +29,9 @@ import {
 } from 'lucide-react';
 import { useDairy } from '../context/DairyContext';
 import { useAuth } from '../context/AuthContext';
-import { getProductImage } from './admin/ProductsPricing';
 import SubscribeModal from '../components/SubscribeModal';
 import Footer from '../components/Footer';
-import { CLOUDINARY_MEDIA } from '../constants/cloudinaryMedia';
+import { CLOUDINARY_MEDIA, getProductImage } from '../constants/cloudinaryMedia';
 import { useDesktopScrollReveal } from '../hooks/useDesktopScrollReveal';
 
 const DEFAULT_HOME_PRODUCTS = [
@@ -1221,7 +1220,7 @@ export default function HomePage({ setActiveTab }) {
             <span>The Honest Purity Standard</span>
           </div>
           <h2 style={{ fontSize: 'clamp(2rem, 3.5vw, 2.8rem)', color: '#0c2340', fontWeight: 900 }}>
-            Why Natural Milk Dairy Leaves Others Far Behind
+            Why Milk Dairy Leaves Others Far Behind
           </h2>
           <p style={{ color: '#597361', maxWidth: '640px', margin: '8px auto 0 auto', fontSize: '1rem' }}>
             Compare fresh glass-bottled dairy directly against supermarket plastic pouches and traditional loose milkmen.
@@ -1242,7 +1241,7 @@ export default function HomePage({ setActiveTab }) {
               <tr style={{ background: '#f4f8f5' }}>
                 <th style={{ padding: '20px 24px', fontSize: '0.98rem', color: '#0c2340' }}>Standard / Purity Metric</th>
                 <th style={{ padding: '20px 24px', fontSize: '1.05rem', color: '#059669', background: '#ecfdf5', fontWeight: 900 }}>
-                  🌿 Natural Milk Dairy (Ours)
+                  🌿 Milk Dairy (Ours)
                 </th>
                 <th style={{ padding: '20px 24px', fontSize: '0.96rem', color: '#64748b' }}>Supermarket Plastic Pouches</th>
                 <th style={{ padding: '20px 24px', fontSize: '0.96rem', color: '#64748b' }}>Local Dudhwala (Loose Milk)</th>

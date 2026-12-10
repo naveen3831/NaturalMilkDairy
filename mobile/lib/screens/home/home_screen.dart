@@ -1320,7 +1320,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Text(
-                          'NATURAL MILK DAIRY',
+                          'MILK DAIRY',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(

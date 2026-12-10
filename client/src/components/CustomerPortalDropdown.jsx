@@ -459,7 +459,7 @@ export default function CustomerPortalDropdown({
         }}
       >
         <span style={{ fontSize: '0.74rem', color: '#94a3b8' }}>
-          Natural Milk Dairy Portal
+          Milk Dairy Portal
         </span>
         <button
           type="button"

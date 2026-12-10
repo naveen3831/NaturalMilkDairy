@@ -1,5 +1,5 @@
 /**
- * Google Authentication Service for Natural Milk Dairy (Web & Mobile Web)
+ * Google Authentication Service for Milk Dairy (Web & Mobile Web)
  * Project: milkdairy-2800e
  */
 

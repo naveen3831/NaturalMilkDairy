@@ -63,7 +63,7 @@ export default function AdminProfileView({ setActiveTab }) {
   };
 
   const handleSignOut = () => {
-    if (window.confirm('Are you sure you want to sign out from the Natural Milk Dairy Admin Console?')) {
+    if (window.confirm('Are you sure you want to sign out from the Milk Dairy Admin Console?')) {
       logout();
       if (typeof setActiveTab === 'function') {
         setActiveTab('home');
@@ -467,7 +467,7 @@ export default function AdminProfileView({ setActiveTab }) {
       </button>
 
       <div style={{ textAlign: 'center', fontSize: '0.74rem', color: '#94a3b8', fontWeight: 600 }}>
-        Natural Milk Dairy · Admin Portal v1.0.0
+        Milk Dairy · Admin Portal v1.0.0
       </div>
     </div>
   );

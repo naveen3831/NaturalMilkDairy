@@ -12,8 +12,7 @@ import {
   Edit2,
   Sparkles,
 } from 'lucide-react';
-import { CLOUDINARY_MEDIA, PRESET_GALLERY, getDefaultProductImage } from '../../constants/cloudinaryMedia';
-import { getProductImage } from './ProductsPricing';
+import { CLOUDINARY_MEDIA, PRESET_GALLERY, getDefaultProductImage, getProductImage } from '../../constants/cloudinaryMedia';
 
 const PRESET_IMAGES = PRESET_GALLERY;
 

@@ -465,11 +465,11 @@ export default function LoginPage({ setActiveTab }) {
           <div
             className="auth-logo-wrap"
             onClick={() => setActiveTab('home')}
-            title="Natural Milk Dairy - Back to Home"
+            title="Milk Dairy - Back to Home"
           >
             <img
               src={CLOUDINARY_MEDIA.logo || CLOUDINARY_MEDIA.logoPng}
-              alt="Natural Milk Dairy"
+              alt="Milk Dairy"
               className="auth-logo-img"
               onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logoPng; }}
             />
@@ -720,7 +720,7 @@ export default function LoginPage({ setActiveTab }) {
                         Choose an Account
                       </div>
                       <div style={{ fontSize: '0.8rem', color: '#6b7280' }}>
-                        to continue to Natural Milk Dairy
+                        to continue to Milk Dairy
                       </div>
                     </div>
                   </div>

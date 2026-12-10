@@ -29,7 +29,7 @@ app.get('/api/health', (req, res) => {
   } catch (_) {}
   res.status(200).json({
     status: 'ok',
-    app: 'Natural Milk Dairy API',
+    app: 'Milk Dairy API',
     mongodb: mongoConnected ? 'connected' : 'connecting',
     database: dbName,
     timestamp: new Date().toISOString(),
@@ -41,7 +41,7 @@ const server = http.createServer(app);
 // 2. Yield to event loop immediately after listen() so /api/health responds in <50ms without 502 race conditions
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`\n======================================================`);
-  console.log(`🥛 NATURAL MILK DAIRY — Server Running on Port ${PORT}`);
+  console.log(`🥛 MILK DAIRY — Server Running on Port ${PORT}`);
   console.log(`🌿 Natural • Pure • Healthy`);
   console.log(`📡 Health API: http://0.0.0.0:${PORT}/api/health`);
   console.log(`⚡ WebSocket:  ws://0.0.0.0:${PORT}/ws`);
@@ -195,7 +195,7 @@ function bootstrapApplication() {
     if (fs.existsSync(indexPath)) {
       return res.sendFile(indexPath);
     }
-    return res.status(200).send('Natural Milk Dairy API is active.');
+    return res.status(200).send('Milk Dairy API is active.');
   });
   } catch (bootErr) {
     console.error('❌ Server bootstrap error:', bootErr);

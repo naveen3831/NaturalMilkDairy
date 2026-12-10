@@ -2,7 +2,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import '../config/app_config.dart';
 
 class AppConstants {
-  static const String appName = 'Natural Milk Dairy';
+  static const String appName = 'Milk Dairy';
   static const String appTagline = 'Pure • Fresh • Untampered';
   static const String supportPhone = '+919876543210';
   static const String supportDisplayPhone = '+91 98765 43210';

@@ -1,11 +1,10 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Heart, LayoutGrid, Soup, Calendar, Search, ShoppingCart, Leaf, PhoneCall, Truck, X, Milk, Sparkles, Check, ArrowRight, ShieldCheck, Droplets, Clock, HeartHandshake, Eye, Snowflake, Flame } from 'lucide-react';
 import { useDairy } from '../context/DairyContext';
-import { getProductImage } from './admin/ProductsPricing';
 import SubscribeModal from '../components/SubscribeModal';
 import ProductDetailsView from './ProductDetailsView';
 import Footer from '../components/Footer';
-import { CLOUDINARY_MEDIA } from '../constants/cloudinaryMedia';
+import { CLOUDINARY_MEDIA, getProductImage } from '../constants/cloudinaryMedia';
 import { useAuth } from '../context/AuthContext';
 import { useDesktopScrollReveal } from '../hooks/useDesktopScrollReveal';
 

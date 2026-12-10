@@ -4,9 +4,9 @@ const path = require('path');
 const fs = require('fs');
 const https = require('https');
 
-// Official Natural Milk Dairy Logo hosted on Cloudinary only (no local image files on disk)
+// Official Milk Dairy Logo hosted on Cloudinary only (no local image files on disk)
 const CLOUDINARY_LOGO_URL =
-  'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg';
+  'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png';
 const LOGO_CID = 'company-logo@naturalmilkdairy';
 
 let cachedLogoBuffer = null;
@@ -162,7 +162,7 @@ const buildCredentialsEmailHtml = ({
                 <td align="center" style="width: 68px; height: 68px; border-radius: 50%; background-color: #ffffff; border: 1px solid #bbf7d0; padding: 5px;">
                   <img
                     src="${logoSrc}"
-                    alt="Natural Milk Dairy"
+                    alt="Milk Dairy"
                     width="58"
                     height="58"
                     style="width: 58px; height: 58px; border-radius: 50%; display: block; object-fit: contain; margin: 0 auto;"
@@ -170,7 +170,7 @@ const buildCredentialsEmailHtml = ({
                 </td>
               </tr>
             </table>
-            <h1 style="color: #064e3b; font-size: 19px; font-weight: 900; margin: 0; letter-spacing: 0.4px; font-family: Arial, Helvetica, sans-serif;">NATURAL MILK DAIRY</h1>
+            <h1 style="color: #064e3b; font-size: 19px; font-weight: 900; margin: 0; letter-spacing: 0.4px; font-family: Arial, Helvetica, sans-serif;">MILK DAIRY</h1>
             <p style="color: #059669; font-size: 11px; text-transform: uppercase; margin: 4px 0 0 0; letter-spacing: 1.4px; font-weight: 700; font-family: Arial, Helvetica, sans-serif;">
               ${escapeHtml(subtitle)}
             </p>
@@ -210,7 +210,7 @@ const buildCredentialsEmailHtml = ({
         <!-- Footer -->
         <tr>
           <td align="center" style="background-color: #f8faf9; padding: 16px 20px; border-top: 1px solid #e2ece5; font-size: 12px; color: #64748b; line-height: 1.5;">
-            &copy; ${new Date().getFullYear()} Natural Milk Dairy. All rights reserved.<br>
+            &copy; ${new Date().getFullYear()} Milk Dairy. All rights reserved.<br>
             Please keep your login credentials confidential.
           </td>
         </tr>
@@ -230,7 +230,7 @@ const sendCredentialsMail = async ({ to, subject, text, html, attachments = [] }
   const logoBuffer = await getCloudinaryLogoBuffer();
   if (logoBuffer && !finalAttachments.some((a) => a.cid === LOGO_CID)) {
     finalAttachments.push({
-      filename: 'logo.jpg',
+      filename: 'logo.png',
       content: logoBuffer,
       cid: LOGO_CID,
       contentDisposition: 'inline',
@@ -244,7 +244,7 @@ const sendCredentialsMail = async ({ to, subject, text, html, attachments = [] }
   }
 
   const mailOptions = {
-    from: `"Natural Milk Dairy" <${fromEmail}>`,
+    from: `"Milk Dairy" <${fromEmail}>`,
     replyTo: fromEmail,
     to,
     subject,
@@ -302,10 +302,10 @@ const sendCustomerCredentialsEmail = async (customer, password, options = {}) =>
   const createdByName = options?.createdByName ? ` (${options.createdByName})` : '';
 
   let introText =
-    'Your customer account has been registered by the Natural Milk Dairy administrator. Here are your portal login credentials:';
+    'Your customer account has been registered by the Milk Dairy administrator. Here are your portal login credentials:';
   if (createdByRole === 'self') {
     introText =
-      'Thank you for registering with Natural Milk Dairy. Your customer account is ready—here are your login credentials:';
+      'Thank you for registering with Milk Dairy. Your customer account is ready—here are your login credentials:';
   } else if (createdByRole === 'delivery_boy') {
     introText = `Your customer account has been registered by your delivery partner${createdByName}. Here are your portal login credentials:`;
   }
@@ -335,7 +335,7 @@ const sendCustomerCredentialsEmail = async (customer, password, options = {}) =>
   }
 
   const htmlContent = buildCredentialsEmailHtml({
-    pageTitle: 'Natural Milk Dairy - Account Credentials',
+    pageTitle: 'Milk Dairy - Account Credentials',
     subtitle: 'Pure • Fresh • Doorstep Delivery',
     greetingName: customer.name,
     introText,
@@ -348,7 +348,7 @@ const sendCustomerCredentialsEmail = async (customer, password, options = {}) =>
   });
 
   const plainText = [
-    'NATURAL MILK DAIRY - ACCOUNT CREDENTIALS',
+    'MILK DAIRY - ACCOUNT CREDENTIALS',
     '========================================',
     `Welcome, ${customer.name}!`,
     '',
@@ -363,12 +363,12 @@ const sendCustomerCredentialsEmail = async (customer, password, options = {}) =>
     ...(detailsLines.length ? ['', ...detailsLines] : []),
     '',
     'Please keep your login credentials confidential.',
-    'Natural Milk Dairy Team',
+    'Milk Dairy Team',
   ].join('\n');
 
   const res = await sendCredentialsMail({
     to: customer.email,
-    subject: `Natural Milk Dairy — Your Login Credentials (${customer.name})`,
+    subject: `Milk Dairy — Your Login Credentials (${customer.name})`,
     text: plainText,
     html: htmlContent,
   });
@@ -390,7 +390,7 @@ const sendPartnerCredentialsEmail = async (partner, password) => {
   const driverPortalLoginUrl = `${loginUrl}/?portal=delivery&tab=login`;
 
   const introText =
-    'You have been registered as a Delivery Partner by the Natural Milk Dairy administrator. Use the credentials below to sign in to your delivery partner portal:';
+    'You have been registered as a Delivery Partner by the Milk Dairy administrator. Use the credentials below to sign in to your delivery partner portal:';
 
   const credentialRows = [
     { label: 'Partner Name', value: partner.name },
@@ -407,7 +407,7 @@ const sendPartnerCredentialsEmail = async (partner, password) => {
   ];
 
   const htmlContent = buildCredentialsEmailHtml({
-    pageTitle: 'Natural Milk Dairy - Delivery Partner Credentials',
+    pageTitle: 'Milk Dairy - Delivery Partner Credentials',
     subtitle: 'Delivery Partner Fleet Portal',
     greetingName: partner.name,
     introText,
@@ -420,7 +420,7 @@ const sendPartnerCredentialsEmail = async (partner, password) => {
   });
 
   const plainText = [
-    'NATURAL MILK DAIRY - DELIVERY PARTNER CREDENTIALS',
+    'MILK DAIRY - DELIVERY PARTNER CREDENTIALS',
     '=================================================',
     `Welcome, ${partner.name}!`,
     '',
@@ -435,12 +435,12 @@ const sendPartnerCredentialsEmail = async (partner, password) => {
     `- Portal URL: ${driverPortalLoginUrl}`,
     '',
     'Please keep your login credentials confidential.',
-    'Natural Milk Dairy Fleet Operations',
+    'Milk Dairy Fleet Operations',
   ].join('\n');
 
   const res = await sendCredentialsMail({
     to: partner.email,
-    subject: `Natural Milk Dairy — Delivery Partner Credentials (${partner.name})`,
+    subject: `Milk Dairy — Delivery Partner Credentials (${partner.name})`,
     text: plainText,
     html: htmlContent,
   });
@@ -467,7 +467,7 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
     <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Natural Milk Dairy - Password Reset OTP</title>
+      <title>Milk Dairy - Password Reset OTP</title>
     </head>
     <body style="margin: 0; padding: 0; background-color: #f1f5f3; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #0f172a;">
       <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f1f5f3; padding: 24px 12px;">
@@ -478,8 +478,8 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
               <!-- Brand Header -->
               <tr>
                 <td style="background: linear-gradient(135deg, #0d5c3a 0%, #064e3b 100%); padding: 28px 24px; text-align: center;">
-                  <img src="${logoSrc}" alt="Natural Milk Dairy Logo" width="68" height="68" style="border-radius: 50%; background: #ffffff; padding: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); display: inline-block; margin-bottom: 10px;" />
-                  <h1 style="color: #ffffff; font-size: 20px; font-weight: 800; margin: 0; letter-spacing: -0.3px;">Natural Milk Dairy</h1>
+                  <img src="${logoSrc}" alt="Milk Dairy Logo" width="68" height="68" style="border-radius: 50%; background: #ffffff; padding: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); display: inline-block; margin-bottom: 10px;" />
+                  <h1 style="color: #ffffff; font-size: 20px; font-weight: 800; margin: 0; letter-spacing: -0.3px;">Milk Dairy</h1>
                   <p style="color: #a7f3d0; font-size: 12px; font-weight: 600; margin: 4px 0 0 0; text-transform: uppercase; letter-spacing: 0.8px;">Password Recovery Assistance</p>
                 </td>
               </tr>
@@ -489,7 +489,7 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
                 <td style="padding: 28px 24px;">
                   <h2 style="font-size: 18px; font-weight: 800; color: #0f172a; margin: 0 0 10px 0;">Hello ${displayName},</h2>
                   <p style="font-size: 14px; color: #475569; line-height: 1.55; margin: 0 0 20px 0;">
-                    We received a request to reset the password for your <strong>Natural Milk Dairy</strong> account. Enter the verification code below on the screen to change your password:
+                    We received a request to reset the password for your <strong>Milk Dairy</strong> account. Enter the verification code below on the screen to change your password:
                   </p>
 
                   <!-- OTP Highlight Box -->
@@ -509,7 +509,7 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
                   <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #fffbeb; border: 1px solid #fef3c7; border-radius: 10px; margin-bottom: 22px;">
                     <tr>
                       <td style="padding: 12px 14px; font-size: 12.5px; color: #92400e; line-height: 1.5;">
-                        🔒 <strong>Security Warning:</strong> Never share this OTP with anyone. Natural Milk Dairy support staff will never ask for your password or OTP.
+                        🔒 <strong>Security Warning:</strong> Never share this OTP with anyone. Milk Dairy support staff will never ask for your password or OTP.
                       </td>
                     </tr>
                   </table>
@@ -524,7 +524,7 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
               <tr>
                 <td style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 18px 24px; text-align: center;">
                   <div style="font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 4px;">
-                    Natural Milk Dairy — Pure • Fresh • Untampered
+                    Milk Dairy — Pure • Fresh • Untampered
                   </div>
                   <div style="font-size: 11px; color: #64748b;">
                     Need help? Call or WhatsApp our customer care at <strong>+91 98765 43210</strong>
@@ -541,7 +541,7 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
   `;
 
   const plainText = [
-    'NATURAL MILK DAIRY - PASSWORD RESET OTP',
+    'MILK DAIRY - PASSWORD RESET OTP',
     '======================================',
     `Hello ${name || 'Customer'},`,
     '',
@@ -551,13 +551,13 @@ const sendPasswordResetOtpEmail = async ({ to, name, otp, expiresInMinutes = 10 
     'Security Warning: Do not share this OTP with anyone.',
     'If you did not request this, please ignore this email.',
     '',
-    'Natural Milk Dairy Support Team',
+    'Milk Dairy Support Team',
     '+91 98765 43210',
   ].join('\n');
 
   const res = await sendCredentialsMail({
     to,
-    subject: `Natural Milk Dairy — ${otp} is your Password Reset Code`,
+    subject: `Milk Dairy — ${otp} is your Password Reset Code`,
     text: plainText,
     html: htmlContent,
   });
@@ -604,7 +604,7 @@ const sendPasswordResetSuccessEmail = async ({ to, name, role = 'customer', chan
     <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Natural Milk Dairy - Password Successfully ${actionWord}</title>
+      <title>Milk Dairy - Password Successfully ${actionWord}</title>
     </head>
     <body style="margin: 0; padding: 0; background-color: #f1f5f3; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #0f172a;">
       <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f1f5f3; padding: 24px 12px;">
@@ -618,11 +618,11 @@ const sendPasswordResetSuccessEmail = async ({ to, name, role = 'customer', chan
                   <table border="0" cellpadding="0" cellspacing="0" align="center" style="margin: 0 auto 10px auto;">
                     <tr>
                       <td align="center" style="width: 72px; height: 72px; border-radius: 50%; background-color: #ffffff; border: 2px solid #bbf7d0; padding: 5px; box-shadow: 0 4px 12px rgba(0,0,0,0.18);">
-                        <img src="${logoSrc}" alt="Natural Milk Dairy" width="62" height="62" style="width: 62px; height: 62px; border-radius: 50%; display: block; object-fit: contain; margin: 0 auto;" />
+                        <img src="${logoSrc}" alt="Milk Dairy" width="62" height="62" style="width: 62px; height: 62px; border-radius: 50%; display: block; object-fit: contain; margin: 0 auto;" />
                       </td>
                     </tr>
                   </table>
-                  <h1 style="color: #ffffff; font-size: 20px; font-weight: 800; margin: 0; letter-spacing: -0.3px;">Natural Milk Dairy</h1>
+                  <h1 style="color: #ffffff; font-size: 20px; font-weight: 800; margin: 0; letter-spacing: -0.3px;">Milk Dairy</h1>
                   <p style="color: #a7f3d0; font-size: 12px; font-weight: 600; margin: 4px 0 0 0; text-transform: uppercase; letter-spacing: 0.8px;">Account Security Confirmation</p>
                 </td>
               </tr>
@@ -639,7 +639,7 @@ const sendPasswordResetSuccessEmail = async ({ to, name, role = 'customer', chan
 
                   <h2 style="font-size: 17px; font-weight: 800; color: #0f172a; margin: 0 0 12px 0;">Hello ${displayName},</h2>
                   <p style="font-size: 14px; color: #475569; line-height: 1.55; margin: 0 0 20px 0;">
-                    This is an official security confirmation that the password for your <strong>Natural Milk Dairy</strong> account was successfully ${actionWord.toLowerCase()} on <strong>${formattedDate} (IST)</strong>.
+                    This is an official security confirmation that the password for your <strong>Milk Dairy</strong> account was successfully ${actionWord.toLowerCase()} on <strong>${formattedDate} (IST)</strong>.
                   </p>
 
                   <!-- Account Details Table -->
@@ -685,7 +685,7 @@ const sendPasswordResetSuccessEmail = async ({ to, name, role = 'customer', chan
               <tr>
                 <td style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 18px 24px; text-align: center;">
                   <div style="font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 4px;">
-                    Natural Milk Dairy — Pure • Fresh • Untampered
+                    Milk Dairy — Pure • Fresh • Untampered
                   </div>
                   <div style="font-size: 11px; color: #64748b;">
                     Need assistance? Call or WhatsApp our customer care at <strong>+91 98765 43210</strong>
@@ -702,11 +702,11 @@ const sendPasswordResetSuccessEmail = async ({ to, name, role = 'customer', chan
   `;
 
   const plainText = [
-    `NATURAL MILK DAIRY - PASSWORD SUCCESSFULLY ${actionWord.toUpperCase()}`,
+    `MILK DAIRY - PASSWORD SUCCESSFULLY ${actionWord.toUpperCase()}`,
     '==================================================',
     `Hello ${name || 'Customer'},`,
     '',
-    `This is confirmation that your Natural Milk Dairy account password was successfully ${actionWord.toLowerCase()} on ${formattedDate} (IST).`,
+    `This is confirmation that your Milk Dairy account password was successfully ${actionWord.toLowerCase()} on ${formattedDate} (IST).`,
     `Account: ${to}`,
     `Role: ${roleDisplay}`,
     '',
@@ -715,13 +715,13 @@ const sendPasswordResetSuccessEmail = async ({ to, name, role = 'customer', chan
     '',
     `Sign In: ${loginUrl}`,
     '',
-    'Natural Milk Dairy Support Team',
+    'Milk Dairy Support Team',
     '+91 98765 43210',
   ].join('\n');
 
   const res = await sendCredentialsMail({
     to,
-    subject: `Natural Milk Dairy — Your Password Has Been Successfully ${actionWord}`,
+    subject: `Milk Dairy — Your Password Has Been Successfully ${actionWord}`,
     text: plainText,
     html: htmlContent,
   });

@@ -101,7 +101,7 @@ class _GoogleCompleteProfileScreenState extends State<GoogleCompleteProfileScree
                 const SizedBox(width: 10),
                 Expanded(
                   child: Text(
-                    'Welcome to Natural Milk Dairy, ${_nameController.text.trim()}!',
+                    'Welcome to Milk Dairy, ${_nameController.text.trim()}!',
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600),
                   ),
                 ),

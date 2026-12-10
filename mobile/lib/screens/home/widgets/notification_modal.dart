@@ -431,7 +431,7 @@ class _NotificationModalState extends State<NotificationModal> {
         'iconBg': const Color(0xFFE8F5EE),
         'title': '🌿 100% Pure & Fresh Dairy Guarantee',
         'body': 'Raw chilled A2 farm milk delivered every morning with zero adulteration, direct from our certified dairy.',
-        'time': 'Natural Milk',
+        'time': 'Milk Dairy',
         'isRead': true,
         'date': 'Today',
       });

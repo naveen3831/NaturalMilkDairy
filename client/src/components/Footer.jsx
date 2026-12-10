@@ -8,14 +8,14 @@ export default function Footer({ setActiveTab }) {
   const { contactInfo } = useDairy();
 
   const info = contactInfo || {};
-  const companyName = info.companyName || 'NATURAL MILK DAIRY PRIVATE LIMITED';
+  const companyName = info.companyName || 'MILK DAIRY PRIVATE LIMITED';
   const tagline = info.tagline || 'Pure • Fresh • Healthy';
   const description =
     info.description ||
     'Delivering pure farm-fresh unpasteurized milk and authentic dairy products directly to your doorstep across Mumbai.';
   const address =
     info.address ||
-    'Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053';
+    'Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053';
   const phone = info.phone || '+91 98765 43210';
   const cleanPhone = info.cleanPhone || '919876543210';
   const email = info.email || 'care@naturalmilkdairy.com';
@@ -74,13 +74,13 @@ export default function Footer({ setActiveTab }) {
                 <div className="nmd-spesh-logo-box">
                   <img
                     src={effectiveLogo}
-                    alt="Natural Milk Dairy"
+                    alt="Milk Dairy"
                     className="nmd-spesh-logo-img"
                     onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logo; }}
                   />
                 </div>
                 <div className="nmd-spesh-brand-names">
-                  <span className="nmd-spesh-brand-main">NATURAL MILK DAIRY</span>
+                  <span className="nmd-spesh-brand-main">MILK DAIRY</span>
                   <span className="nmd-spesh-brand-sub">PRIVATE LIMITED</span>
                 </div>
               </div>
@@ -267,7 +267,7 @@ export default function Footer({ setActiveTab }) {
           {/* Divider & Bottom Row */}
           <div className="nmd-spesh-bottom-bar">
             <div className="nmd-spesh-copyright">
-              © {new Date().getFullYear()} NATURAL MILK DAIRY PRIVATE LIMITED. All rights reserved.
+              © {new Date().getFullYear()} MILK DAIRY PRIVATE LIMITED. All rights reserved.
             </div>
 
             <div className="nmd-spesh-legal-links">
@@ -309,12 +309,12 @@ export default function Footer({ setActiveTab }) {
           <div className="nmd-mobile-footer-logo">
             <img
               src={effectiveLogo}
-              alt="Natural Milk Dairy"
+              alt="Milk Dairy"
               onError={(e) => { e.currentTarget.src = CLOUDINARY_MEDIA.logo; }}
             />
           </div>
           <div className="nmd-mobile-footer-brand-info">
-            <span className="nmd-mobile-footer-title">NATURAL MILK DAIRY</span>
+            <span className="nmd-mobile-footer-title">MILK DAIRY</span>
             <span className="nmd-mobile-footer-tagline">Pure • Fresh • Healthy</span>
           </div>
         </div>
@@ -449,7 +449,7 @@ export default function Footer({ setActiveTab }) {
 
         {/* Copyright Note */}
         <p className="nmd-mobile-footer-copy">
-          © {new Date().getFullYear()} NATURAL MILK DAIRY PRIVATE LIMITED. All rights reserved.
+          © {new Date().getFullYear()} MILK DAIRY PRIVATE LIMITED. All rights reserved.
         </p>
       </div>
 
@@ -479,7 +479,7 @@ export default function Footer({ setActiveTab }) {
               {legalModal === 'privacy' ? (
                 <>
                   <p>
-                    Natural Milk Dairy Private Limited values customer privacy. We collect minimal personal information (such as delivery address and phone number) strictly to deliver fresh dairy to your doorstep every morning.
+                    Milk Dairy Private Limited values customer privacy. We collect minimal personal information (such as delivery address and phone number) strictly to deliver fresh dairy to your doorstep every morning.
                   </p>
                   <p>
                     We do not sell or share customer data with third-party advertisers. All payment processing conforms to RBI and PCI-DSS compliance standards.

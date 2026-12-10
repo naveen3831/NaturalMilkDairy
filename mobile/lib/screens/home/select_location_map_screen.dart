@@ -735,7 +735,7 @@ class _SelectLocationMapScreenState extends State<SelectLocationMapScreen>
                     ),
                     const SizedBox(height: 18),
 
-                    // Full-width Natural Milk Dairy Brand Green "Confirm Location" Button
+                    // Full-width Milk Dairy Brand Green "Confirm Location" Button
                     SizedBox(
                       width: double.infinity,
                       height: 52,

@@ -546,7 +546,7 @@ export function ExtendSubscriptionFullPage({ user, onClose, onSuccess }) {
           onSuccess(
             hasActiveSub
               ? `Subscription extended by ${selectedDays} days! Payment verified via Razorpay.`
-              : `Subscription activated successfully for ${selectedDays} days! Welcome to Natural Milk Dairy.`
+              : `Subscription activated successfully for ${selectedDays} days! Welcome to Milk Dairy.`
           );
         },
         onError: (err) => {

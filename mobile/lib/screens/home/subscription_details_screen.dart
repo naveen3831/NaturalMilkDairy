@@ -1923,7 +1923,7 @@ void _openRazorpayPaymentSheet({
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   const Text(
-                                    'Natural Milk Dairy',
+                                    'Milk Dairy',
                                     style: TextStyle(
                                       color: Colors.white,
                                       fontSize: 15,
@@ -3118,7 +3118,7 @@ class _ExtendSubscriptionPageState extends State<_ExtendSubscriptionPage> {
             Navigator.pop(context);
             widget.onSuccess(hasActive
                 ? 'Subscription extended by $selectedDays days! Payment verified via Razorpay.'
-                : 'Subscription activated successfully for $selectedDays days! Welcome to Natural Milk Dairy.');
+                : 'Subscription activated successfully for $selectedDays days! Welcome to Milk Dairy.');
           }
         },
         onRetry: _handleExtendWithRazorpay,

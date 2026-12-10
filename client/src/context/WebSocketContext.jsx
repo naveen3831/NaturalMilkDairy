@@ -13,6 +13,13 @@ export const WebSocketProvider = ({ children }) => {
   const pingIntervalRef = useRef(null);
   const generationRef = useRef(0);
   const authenticatedRef = useRef(false);
+  const tokenRef = useRef(token);
+  const prevTokenRef = useRef(token);
+  const logoutRef = useRef(logout);
+
+  useEffect(() => {
+    logoutRef.current = logout;
+  }, [logout]);
 
   const getWsUrl = () => {
     return getWebSocketUrl();
@@ -31,11 +38,12 @@ export const WebSocketProvider = ({ children }) => {
 
       ws.onopen = () => {
         if (generationRef.current !== generation) {
-          ws.close();
+          ws.close(1000, 'Stale connection');
           return;
         }
-        if (token) {
-          ws.send(JSON.stringify({ type: 'AUTH', token }));
+        const currentToken = tokenRef.current;
+        if (currentToken) {
+          ws.send(JSON.stringify({ type: 'AUTH', token: currentToken }));
         } else {
           ws.send(JSON.stringify({ type: 'GUEST' }));
         }
@@ -60,7 +68,7 @@ export const WebSocketProvider = ({ children }) => {
           if (data.type === 'AUTH_REQUIRED') return;
           if (data.type === 'PONG') return;
           if (data.type === 'AUTH_EXPIRED') {
-            logout();
+            logoutRef.current?.();
             return;
           }
 
@@ -92,6 +100,12 @@ export const WebSocketProvider = ({ children }) => {
         }
       };
 
+      ws.onerror = () => {
+        if (ws.readyState === WebSocket.OPEN) {
+          ws.close();
+        }
+      };
+
       ws.onclose = () => {
         if (wsRef.current === ws) {
           authenticatedRef.current = false;
@@ -104,10 +118,6 @@ export const WebSocketProvider = ({ children }) => {
           reconnectTimeoutRef.current = setTimeout(connect, 3000);
         }
       };
-
-      ws.onerror = () => {
-        ws.close();
-      };
     } catch (err) {
       console.warn('WebSocket connection init failed:', err);
       if (generationRef.current === generation) {
@@ -115,21 +125,53 @@ export const WebSocketProvider = ({ children }) => {
         reconnectTimeoutRef.current = setTimeout(connect, 4000);
       }
     }
-  }, [token, logout]);
+  }, []);
+
+  // Re-authenticate on the existing open socket when token changes instead of tearing down TCP
+  useEffect(() => {
+    tokenRef.current = token;
+    if (prevTokenRef.current === token) return;
+    prevTokenRef.current = token;
+
+    const ws = wsRef.current;
+    if (ws && ws.readyState === WebSocket.OPEN) {
+      if (token) {
+        ws.send(JSON.stringify({ type: 'AUTH', token }));
+      } else {
+        ws.send(JSON.stringify({ type: 'GUEST' }));
+      }
+    }
+  }, [token]);
 
   useEffect(() => {
     generationRef.current += 1;
     authenticatedRef.current = false;
     setIsConnected(false);
-    connect();
+
+    // Defer initial connection by one tick so React StrictMode's synchronous
+    // mount -> unmount -> remount cancels cleanly without aborting a handshake.
+    const initTimer = setTimeout(() => {
+      connect();
+    }, 0);
+
+    const handlePageHide = () => {
+      const ws = wsRef.current;
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.close(1000, 'Page unloading');
+      }
+    };
+    window.addEventListener('pagehide', handlePageHide);
 
     return () => {
+      clearTimeout(initTimer);
+      window.removeEventListener('pagehide', handlePageHide);
       generationRef.current += 1;
       if (reconnectTimeoutRef.current) clearTimeout(reconnectTimeoutRef.current);
       if (pingIntervalRef.current) clearInterval(pingIntervalRef.current);
-      if (wsRef.current) {
-        wsRef.current.close();
-        wsRef.current = null;
+      const ws = wsRef.current;
+      wsRef.current = null;
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.close(1000, 'Client unmounted');
       }
       authenticatedRef.current = false;
     };

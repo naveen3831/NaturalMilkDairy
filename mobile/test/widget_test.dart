@@ -12,8 +12,8 @@ void main() {
     SharedPreferences.setMockInitialValues({});
   });
 
-  group('Natural Milk Dairy App Unit & Widget Tests', () {
-    testWidgets('Natural Milk Dairy smoke test - app initializes properly', (WidgetTester tester) async {
+  group('Milk Dairy App Unit & Widget Tests', () {
+    testWidgets('Milk Dairy smoke test - app initializes properly', (WidgetTester tester) async {
       await tester.pumpWidget(const NaturalMilkDairyApp());
       // Advance clock past splash animation timer
       await tester.pump(const Duration(seconds: 2));
@@ -55,7 +55,7 @@ void main() {
     });
 
     test('AppConstants defaults', () {
-      expect(AppConstants.appName, 'Natural Milk Dairy');
+      expect(AppConstants.appName, 'Milk Dairy');
       expect(AppConstants.morningSlotTime, '5:00 AM – 6:30 AM');
     });
   });

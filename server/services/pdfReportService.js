@@ -4,7 +4,7 @@ const fs = require('fs');
 const https = require('https');
 
 const CLOUDINARY_LOGO_URL =
-  'https://res.cloudinary.com/ddgjubbbx/image/upload/v1794545619/natural-milk-dairy/assets/logo.jpg';
+  'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png';
 
 let cachedLogoBuffer = null;
 
@@ -30,7 +30,7 @@ const getCloudinaryLogoBuffer = async () => {
 };
 
 /**
- * Natural Milk Dairy - Professional PDF Report Service
+ * Milk Dairy - Professional PDF Report Service
  * Produces clean, publication-grade executive statements and reports for:
  * 1. Customers (Weekly / Monthly / Entire History)
  * 2. Delivery Partners (Route Deliveries & Cash Collection Statements)
@@ -79,7 +79,7 @@ const drawHeader = (doc, title, subtitle, periodLabel, logoBuffer = null) => {
   }
 
   // Dairy Title & Branding
-  doc.fontSize(18).font('Helvetica-Bold').fillColor('#0d5c3a').text('NATURAL MILK DAIRY', textX, 24);
+  doc.fontSize(18).font('Helvetica-Bold').fillColor('#0d5c3a').text('MILK DAIRY', textX, 24);
   doc.fontSize(8.5).font('Helvetica').fillColor('#555555').text('100% Pure Organic Farm Milk • Chilled to 4°C • Doorstep Daily Delivery', textX, 43);
   doc.fontSize(8).fillColor('#64748b').text('Helpline: +91 97018 78789  |  Email: contact@naturalmilkdairy.com  |  Hyderabad, Telangana', textX, 56);
 
@@ -112,7 +112,7 @@ const addFooterAndPageNumbers = (doc) => {
     doc.moveTo(40, bottomY - 6).lineTo(doc.page.width - 40, bottomY - 6).strokeColor('#e2e8f0').lineWidth(0.75).stroke();
 
     doc.fontSize(7.5).font('Helvetica').fillColor('#94a3b8').text(
-      'Natural Milk Dairy Management Portal • Confidential Document',
+      'Milk Dairy Management Portal • Confidential Document',
       40,
       bottomY,
       { align: 'left', width: 300 }
@@ -552,7 +552,7 @@ const generateAdminPdfReport = async ({ summary, partnerPerformance = [], dailyT
   drawHeader(
     doc,
     'Executive Operations & Financial Report',
-    'Natural Milk Dairy Enterprise Operations',
+    'Milk Dairy Enterprise Operations',
     periodLabel,
     logoBuffer
   );

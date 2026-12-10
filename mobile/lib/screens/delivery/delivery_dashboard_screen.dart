@@ -5982,7 +5982,7 @@ class _DeliveryPartnerDashboardScreenState extends State<DeliveryPartnerDashboar
                         style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13, color: Color(0xFF0D5C3A), letterSpacing: 0.5),
                       ),
                       const Text(
-                        'Verified Natural Milk Dairy Fleet Partner',
+                        'Verified Milk Dairy Fleet Partner',
                         style: TextStyle(fontSize: 11, color: Color(0xFF059669), fontWeight: FontWeight.w600),
                       ),
                     ],
@@ -6269,7 +6269,7 @@ class _DeliveryPartnerDashboardScreenState extends State<DeliveryPartnerDashboar
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _buildSubScreenHeader('Personal Information', 'Identity & verified credentials across Natural Milk Dairy fleet.'),
+          _buildSubScreenHeader('Personal Information', 'Identity & verified credentials across Milk Dairy fleet.'),
           const SizedBox(height: 16),
           Container(
             padding: const EdgeInsets.all(18),

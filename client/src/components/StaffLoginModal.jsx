@@ -106,7 +106,7 @@ export default function StaffLoginModal({ isOpen, onClose, onLoginSuccess }) {
             <div>
               <h3 style={{ color: '#ffffff', fontSize: '1.25rem', margin: 0 }}>Staff Portal Login</h3>
               <p style={{ color: '#86efac', fontSize: '0.85rem', margin: '4px 0 0 0' }}>
-                Natural Milk Dairy Management System
+                Milk Dairy Management System
               </p>
             </div>
           </div>

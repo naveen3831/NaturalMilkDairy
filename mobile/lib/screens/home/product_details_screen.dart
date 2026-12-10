@@ -447,7 +447,7 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   const Text(
-                                    'NATURAL MILK DAIRY',
+                                    'MILK DAIRY',
                                     style: TextStyle(
                                       color: Color(0xFF38BDF8),
                                       fontSize: 10,

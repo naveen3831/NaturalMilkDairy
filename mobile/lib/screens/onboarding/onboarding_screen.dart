@@ -19,7 +19,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     {
       'type': 'logo',
       'image': 'assets/images/logo.png',
-      'networkImage': 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1791460679/natural-milk-dairy/branding/logo.jpg',
+      'networkImage': 'https://res.cloudinary.com/ddgjubbbx/image/upload/v1796895730/natural-milk-dairy/assets/milk_dairy_logo.png',
       'tag': '100% PURE & RAW',
       'tagIcon': Icons.verified_rounded,
       'title': 'Pure Farm Fresh Milk',
@@ -107,7 +107,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               ),
               const SizedBox(width: 8),
               const Text(
-                'Natural Milk',
+                'Milk Dairy',
                 style: TextStyle(
                   color: AppColors.dairyBlue,
                   fontWeight: FontWeight.w800,

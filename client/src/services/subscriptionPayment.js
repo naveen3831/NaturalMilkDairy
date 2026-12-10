@@ -193,7 +193,7 @@ export async function startSubscriptionPayment(params = {}) {
     key: keyId,
     amount: order.amount,
     currency: order.currency || 'INR',
-    name: 'Natural Milk Dairy',
+    name: 'Milk Dairy',
     description,
     order_id: order.id,
     prefill: {

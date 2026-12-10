@@ -508,7 +508,7 @@ export default function GoogleCompleteProfilePage({ setActiveTab }) {
         <div className="gcp-brand-header">
           <img
             src={CLOUDINARY_MEDIA.logo || CLOUDINARY_MEDIA.logoPng}
-            alt="Natural Milk Dairy"
+            alt="Milk Dairy"
             className="gcp-brand-logo"
             onClick={() => setActiveTab('home')}
           />

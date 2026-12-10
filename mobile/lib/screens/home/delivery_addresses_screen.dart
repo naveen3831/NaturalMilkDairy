@@ -1627,7 +1627,7 @@ class _DeliveryAddressesScreenState extends State<DeliveryAddressesScreen> {
                   ),
                   const SizedBox(height: 10),
                   const Text(
-                    'Natural Milk Dairy operates silent early morning chilled deliveries in the following Hyderabad zones:',
+                    'Milk Dairy operates silent early morning chilled deliveries in the following Hyderabad zones:',
                     style: TextStyle(fontSize: 11.5, color: Color(0xFF64748B)),
                   ),
                   const SizedBox(height: 10),

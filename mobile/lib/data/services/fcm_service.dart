@@ -80,7 +80,7 @@ class FcmService {
 
       // Listen for incoming foreground messages
       FirebaseMessaging.onMessage.listen((RemoteMessage message) {
-        final title = message.notification?.title ?? message.data['title'] ?? 'Natural Milk Dairy';
+        final title = message.notification?.title ?? message.data['title'] ?? 'Milk Dairy';
         final body = message.notification?.body ?? message.data['message'] ?? 'New notification received';
         InAppNotificationService.showNotification(title: title.toString(), message: body.toString());
       });

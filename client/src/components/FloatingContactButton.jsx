@@ -21,7 +21,7 @@ export default function FloatingContactButton({ activeTab, setActiveTab }) {
           document.documentElement.scrollTop = 0;
           document.body.scrollTop = 0;
         }}
-        aria-label="Contact Natural Milk Dairy Support"
+        aria-label="Contact Milk Dairy Support"
         title="Contact Us"
       >
         <span className="floating-contact-glow" aria-hidden="true" />

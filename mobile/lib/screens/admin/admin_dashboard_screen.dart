@@ -976,7 +976,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
                   style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: Color(0xFF0F172A)),
                 ),
                 Text(
-                  _selectedTabIndex == 4 ? 'Super Admin Details' : 'Natural Milk Dairy',
+                  _selectedTabIndex == 4 ? 'Super Admin Details' : 'Milk Dairy',
                   style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: Color(0xFF059669)),
                 ),
               ],
@@ -3316,7 +3316,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
           const SizedBox(height: 16),
           const Center(
             child: Text(
-              'Natural Milk Dairy · Admin Portal v1.0.0 (Production)',
+              'Milk Dairy · Admin Portal v1.0.0 (Production)',
               style: TextStyle(
                 fontSize: 11,
                 fontWeight: FontWeight.w600,
@@ -3561,7 +3561,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
           ],
         ),
         content: const Text(
-          'Are you sure you want to sign out from the Natural Milk Dairy Admin Console?',
+          'Are you sure you want to sign out from the Milk Dairy Admin Console?',
           style: TextStyle(fontSize: 13, color: Color(0xFF64748B)),
         ),
         actions: [
@@ -5107,7 +5107,7 @@ class _ContactSettingsFullScreenPageState extends State<_ContactSettingsFullScre
         _phoneController.text = data['phone']?.toString() ?? '+91 98765 43210';
         _whatsappController.text = data['whatsapp']?.toString() ?? '+91 98765 43210';
         _emailController.text = data['email']?.toString() ?? 'care@naturalmilkdairy.com';
-        _addressController.text = data['address']?.toString() ?? 'Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053';
+        _addressController.text = data['address']?.toString() ?? 'Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053';
         _hoursController.text = data['workingHours']?.toString() ?? '5:00 AM – 9:00 PM Daily (365 Days)';
 
         final socials = data['socialLinks'] as Map<String, dynamic>? ?? {};
@@ -5428,7 +5428,7 @@ class _ContactSettingsFullScreenPageState extends State<_ContactSettingsFullScre
               ),
               const SizedBox(height: 8),
               Text(
-                _addressController.text.isNotEmpty ? _addressController.text : 'Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053',
+                _addressController.text.isNotEmpty ? _addressController.text : 'Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053',
                 style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: Color(0xFF0F172A), height: 1.45),
               ),
             ],

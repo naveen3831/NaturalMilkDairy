@@ -153,7 +153,7 @@ export default function LandingPage({ setActiveTab }) {
       a: 'Every daily delivery is logged automatically in our digital ledger. At month-end, you receive an itemized statement on WhatsApp with full dates, quantities, and a 1-tap UPI payment link. Cash collection is also supported.',
     },
     {
-      q: 'How is Natural Milk Dairy different from packaged supermarket milk?',
+      q: 'How is Milk Dairy different from packaged supermarket milk?',
       a: 'Supermarket milk is often processed for weeks and reconstituted from powdered milk. Our milk comes directly from grass-fed local dairy cows, chilled immediately at 4°C, and delivered to your doorstep within hours of milking with zero chemicals or water addition.',
     },
   ];
@@ -231,7 +231,7 @@ export default function LandingPage({ setActiveTab }) {
                 marginBottom: '24px',
               }}
             >
-              Natural Milk<br />
+              Milk<br />
               Dairy.<br />
               A fresh start.<br />
               <span style={{ color: '#E5B842' }}>Every single day.</span>
@@ -763,7 +763,7 @@ export default function LandingPage({ setActiveTab }) {
               </h2>
 
               <p style={{ color: '#475569', fontSize: '1.02rem', lineHeight: 1.7, marginBottom: '20px' }}>
-                Natural Milk Dairy was born with a single promise: <strong>zero shortcuts</strong>.
+                Milk Dairy was born with a single promise: <strong>zero shortcuts</strong>.
                 We believe that milk should be as honest as nature intended. No adulteration with vegetable oil,
                 no detergent powders, no hormone injections, and no days spent in warehouses.
               </p>

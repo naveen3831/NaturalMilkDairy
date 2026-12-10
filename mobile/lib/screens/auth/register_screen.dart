@@ -91,7 +91,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
           backgroundColor: AppColors.primaryGreen,
-          content: Text('Welcome to Natural Milk Dairy! Your account is active.'),
+          content: Text('Welcome to Milk Dairy! Your account is active.'),
         ),
       );
       Navigator.of(context).pushAndRemoveUntil(
@@ -191,7 +191,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Join Natural Milk Dairy',
+                  'Join Milk Dairy',
                   style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                         fontWeight: FontWeight.w800,
                         color: AppColors.dairyBlue,

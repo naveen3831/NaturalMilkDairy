@@ -333,7 +333,7 @@ export default function ForgotPasswordModal({ isOpen, onClose, onPasswordResetSu
           {step === 1 && (
             <form onSubmit={handleSendOtp} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
               <p style={{ margin: 0, fontSize: '0.85rem', color: '#475569', lineHeight: 1.5 }}>
-                Enter the email address registered with your Natural Milk Dairy account. We will send a secure 6-digit OTP code to verify your identity.
+                Enter the email address registered with your Milk Dairy account. We will send a secure 6-digit OTP code to verify your identity.
               </p>
 
               <div>

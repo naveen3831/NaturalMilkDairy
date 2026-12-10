@@ -1374,7 +1374,7 @@ export function CustomerSupportPublicModal({ isOpen, onClose, customer }) {
   const phone = '+91 98765 43210';
   const cleanPhone = '919876543210';
   const whatsappMsg = encodeURIComponent(
-    `Hello Natural Milk Dairy Support,\nMy name is ${customer?.name || 'Customer'}${customer?.customerId ? ` (ID: ${customer.customerId})` : ''}. I need assistance regarding my milk delivery.`
+    `Hello Milk Dairy Support,\nMy name is ${customer?.name || 'Customer'}${customer?.customerId ? ` (ID: ${customer.customerId})` : ''}. I need assistance regarding my milk delivery.`
   );
   const waUrl = `https://wa.me/${cleanPhone}?text=${whatsappMsg}`;
 

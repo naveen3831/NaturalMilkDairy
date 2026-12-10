@@ -5732,7 +5732,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
     else if (profileDetailView === 'drop-instructions') viewTitle = 'Drop Instructions';
     else if (profileDetailView === 'support') viewTitle = '24/7 Helpline & Support';
     else if (profileDetailView === 'faq') viewTitle = 'Frequently Asked Questions (FAQ)';
-    else if (profileDetailView === 'about') viewTitle = 'About Natural Milk Dairy';
+    else if (profileDetailView === 'about') viewTitle = 'About Milk Dairy';
     else if (profileDetailView === 'delete-account') viewTitle = 'Delete Account';
 
     return (
@@ -7073,7 +7073,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
                   <Truck size={20} />
                 </div>
                 <div className="mobile-detail-partner-info">
-                  <strong>{currentCustomer.deliveryPlan?.deliveryBoyName || 'Natural Milk Route Partner'}</strong>
+                  <strong>{currentCustomer.deliveryPlan?.deliveryBoyName || 'Milk Dairy Route Partner'}</strong>
                   <p>Local Route Fleet Specialist · {customerArea}</p>
                 </div>
               </div>
@@ -8456,7 +8456,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
               </p>
               <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
                 <a
-                  href={`https://wa.me/917702233931?text=${encodeURIComponent('Hi Natural Milk Dairy team, I have a question regarding my subscription.')}`}
+                  href={`https://wa.me/917702233931?text=${encodeURIComponent('Hi Milk Dairy team, I have a question regarding my subscription.')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{
@@ -8508,7 +8508,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
           </div>
         )}
 
-        {/* 9. ABOUT NATURAL MILK DAIRY */}
+        {/* 9. ABOUT MILK DAIRY */}
         {profileDetailView === 'about' && (
           <div className="mobile-detail-body">
             {/* Story Banner */}
@@ -8518,7 +8518,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
                 Pure A2 Cow Milk, Exactly as Nature Intended.
               </h3>
               <p style={{ margin: 0, fontSize: '0.86rem', color: '#475569', lineHeight: 1.5 }}>
-                Natural Milk Dairy was founded with a single mission: to bring pure, unadulterated, chemical-free raw A2 milk from indigenous Gir cows directly to your doorstep within 3 hours of milking.
+                Milk Dairy was founded with a single mission: to bring pure, unadulterated, chemical-free raw A2 milk from indigenous Gir cows directly to your doorstep within 3 hours of milking.
               </p>
             </div>
 
@@ -9829,12 +9829,12 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
           <span className="customer-app-logo">
             <img
               src={CLOUDINARY_MEDIA.logo}
-              alt="Natural Milk Dairy"
+              alt="Milk Dairy"
               onError={(event) => { event.currentTarget.src = '/logo.png'; }}
             />
           </span>
           <span className="customer-app-brand-copy">
-            <strong>Natural Milk Dairy</strong>
+            <strong>Milk Dairy</strong>
             <small><span /> Customer Console</small>
           </span>
         </button>
@@ -10037,7 +10037,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
               Sign Out of Account?
             </h3>
             <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '0 0 22px 0', lineHeight: 1.5 }}>
-              Are you sure you want to sign out of your Natural Milk Dairy customer account? You can log back in anytime.
+              Are you sure you want to sign out of your Milk Dairy customer account? You can log back in anytime.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
               <button
@@ -10112,7 +10112,7 @@ export default function CustomerPortal({ setActiveTab, onOpenPauseModal, onOpenT
               Delete Account Permanently?
             </h3>
             <p style={{ fontSize: '0.86rem', color: '#64748b', margin: '0 0 16px 0', lineHeight: 1.5 }}>
-              Are you sure you want to permanently delete your <strong>Natural Milk Dairy</strong> customer account?
+              Are you sure you want to permanently delete your <strong>Milk Dairy</strong> customer account?
             </p>
             <div
               style={{

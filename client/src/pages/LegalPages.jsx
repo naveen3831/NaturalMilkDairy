@@ -180,14 +180,14 @@ export function PrivacyPolicyPage({ setActiveTab }) {
   const phone = contactInfo?.phone || '+91 98765 43210';
   const address =
     contactInfo?.address ||
-    'Natural Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053';
+    'Milk Dairy, Unit 12/B, Knowledge Park Rd, Near WEH, Andheri West, Mumbai, Maharashtra 400053';
 
   return (
     <LegalPageShell
       icon={Shield}
       badge="Platform Privacy Policy"
       title="Privacy Policy"
-      subtitle="Learn how Natural Milk Dairy Private Limited collects, uses, safeguards, and deletes your personal data across our website and mobile application."
+      subtitle="Learn how Milk Dairy Private Limited collects, uses, safeguards, and deletes your personal data across our website and mobile application."
       quickLinkLabel="View Terms & Conditions"
       quickLinkTab="terms-and-conditions"
       setActiveTab={setActiveTab}
@@ -261,7 +261,7 @@ export function PrivacyPolicyPage({ setActiveTab }) {
           </button>
         </div>
         <p style={{ margin: 0, fontSize: '0.9rem' }}>
-          <strong>Natural Milk Dairy Private Limited</strong> ·{' '}
+          <strong>Milk Dairy Private Limited</strong> ·{' '}
           <a href={`mailto:${email}`} style={{ color: '#059669', fontWeight: 600 }}>{email}</a> ·{' '}
           <a href={`tel:${phone.replace(/\s+/g, '')}`} style={{ color: '#059669', fontWeight: 600 }}>{phone}</a>
           <br />
@@ -282,15 +282,15 @@ export function TermsConditionsPage({ setActiveTab }) {
       icon={FileText}
       badge="Platform Legal Agreement"
       title="Terms & Conditions"
-      subtitle="Please review these Terms & Conditions carefully before using our Natural Milk Dairy web platform, doorstep subscription services, or Mobile application."
+      subtitle="Please review these Terms & Conditions carefully before using our Milk Dairy web platform, doorstep subscription services, or Mobile application."
       quickLinkLabel="View Privacy Policy"
       quickLinkTab="privacy-policy"
       setActiveTab={setActiveTab}
     >
       <ClauseCard icon={CheckCircle2} label="Clause 01" title="Acceptance of Terms">
         <p style={{ marginTop: 0 }}>
-          Welcome to Natural Milk Dairy Private Limited. By accessing our public website, signing into the customer or
-          delivery partner portal, or using the Natural Milk Dairy mobile application, you agree to comply with and be
+          Welcome to Milk Dairy Private Limited. By accessing our public website, signing into the customer or
+          delivery partner portal, or using the Milk Dairy mobile application, you agree to comply with and be
           bound by these Terms &amp; Conditions.
         </p>
         <p style={{ marginBottom: 0 }}>
@@ -366,7 +366,7 @@ export function AccountDeletionPage({ setActiveTab }) {
     {
       step: 'Step 01',
       title: 'Sign In to Your Account',
-      desc: 'Open the Natural Milk Dairy Android app or website and sign in using your registered mobile number, email & password, or Google Sign-In.',
+      desc: 'Open the Milk Dairy Android app or website and sign in using your registered mobile number, email & password, or Google Sign-In.',
     },
     {
       step: 'Step 02',
@@ -390,7 +390,7 @@ export function AccountDeletionPage({ setActiveTab }) {
       icon={Trash2}
       badge="Account & Data Removal"
       title="Account Deletion Steps"
-      subtitle="Follow these steps to permanently delete your Natural Milk Dairy account and personal information from our mobile app or website."
+      subtitle="Follow these steps to permanently delete your Milk Dairy account and personal information from our mobile app or website."
       quickLinkLabel="View Privacy Policy"
       quickLinkTab="privacy-policy"
       setActiveTab={setActiveTab}
@@ -462,7 +462,7 @@ export function AccountDeletionPage({ setActiveTab }) {
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
           <a
-            href={`mailto:${email}?subject=${encodeURIComponent('Account Deletion Request - Natural Milk Dairy')}`}
+            href={`mailto:${email}?subject=${encodeURIComponent('Account Deletion Request - Milk Dairy')}`}
             style={{
               display: 'inline-flex',
               alignItems: 'center',

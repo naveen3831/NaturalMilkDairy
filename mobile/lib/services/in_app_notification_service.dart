@@ -29,7 +29,7 @@ class InAppNotificationService {
       final payload = (event['payload'] as Map<String, dynamic>?) ?? event;
 
       if (type == 'NOTIFICATION_CREATED' || type == 'NOTIFICATION_RECEIVED') {
-        final title = payload['title']?.toString() ?? event['title']?.toString() ?? 'Natural Milk Dairy';
+        final title = payload['title']?.toString() ?? event['title']?.toString() ?? 'Milk Dairy';
         final message = payload['message']?.toString() ?? event['message']?.toString() ?? 'You have a new update';
         showNotification(title: title, message: message);
       } else if (type == 'DELIVERY_COMPLETED' || type == 'DELIVERY_UPDATED') {
